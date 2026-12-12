@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gauthier Ngandu Kalala</title>
+<meta name="claude:search" content="Site académique personnel d'un enseignant-chercheur en génie mécanique. On y lit sa biographie, son parcours, ses thèmes de recherche, des figures de résultats agrandissables, ses publications avec liens DOI, sa thèse avec une simulation de broyeur à boulets animée, ses enseignements, l'encadrement de ses doctorants et ses coordonnées. Page claire avec une illustration d'engrenages et de signal vibratoire, dans l'esprit d'une fiche technique d'ingénieur.">
+<meta name="description" content="Gauthier Ngandu Kalala, professeur associé en génie mécanique à l'Université de Lubumbashi : diagnostic vibratoire, jumeau numérique et apprentissage automatique pour la surveillance des machines tournantes.">
+<meta property="og:title" content="Gauthier Ngandu Kalala — diagnostic vibratoire et jumeau numérique">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#0b1020,#e8ecf8);--mute:light-dark(#4a5268,#9aa3bd);--zone:light-dark(#eef2ff,#121831);--line:light-dark(#d4dbf5,#26305a);--co:#1240e0;--co2:light-dark(#1240e0,#7d9bff);--cu:#d2691e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;line-height:1.08;margin:0}
+h2{font-size:clamp(28px,3.6vw,42px);margin-bottom:24px}
+h3{font-size:19px;line-height:1.3}
+a{color:var(--co2)}
+p{max-width:68ch}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--co);color:#fff}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);max-width:none}
+nav b{font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-weight:600;font-size:17px;white-space:nowrap;margin-inline-end:auto}
+nav .scroll{display:flex;gap:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav .scroll::-webkit-scrollbar{display:none}
+nav a{flex:none}
+nav a{color:#fff;text-decoration:none;padding:10px 12px;border-radius:6px;white-space:nowrap;font-size:15px}
+nav a:hover,nav a:focus-visible{background:rgba(255,255,255,.16);outline:none}
+@media(max-width:700px){nav b{display:none}}
+</style>
+<nav><div class="wrap"><b>G. Ngandu Kalala</b><div class="scroll">
+<a href="#biographie">Biographie</a><a href="#recherche">Recherche</a><a href="#images">En images</a><a href="#publications">Publications</a><a href="#these">Thèse</a><a href="#enseignement">Enseignement</a><a href="#encadrement">Encadrement</a><a href="#reseau">Collaborations</a><a href="#contact">Contact</a></div></div></nav>
+
+<style>
+.hero{background:var(--zone);padding-block:clamp(32px,5vw,64px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(34px,4.4vw,52px);margin:6px 0 20px}
+.logos{display:flex;align-items:center;gap:12px;margin-bottom:22px}
+.logos img{height:64px;width:auto;background:#fff;border-radius:8px;padding:4px;border:1px solid var(--line)}
+.logos span{font-size:14px;font-weight:600;line-height:1.35;color:var(--mute)}
+footer .wrap{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+footer img{height:40px;width:auto;background:#fff;border-radius:6px;padding:3px}
+.id{display:flex;align-items:center;gap:clamp(16px,2.5vw,28px);flex-wrap:wrap}
+.id>div{flex:1 1 220px}
+.role{margin:0!important}
+.id{margin-bottom:4px}
+.id img{width:clamp(112px,13vw,150px);height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 20%;border-radius:12px;border:4px solid var(--bg);box-shadow:0 10px 24px rgba(11,16,32,.18);flex:none}
+.role{font-size:18px;color:var(--mute);margin:0 0 6px}
+.tag{display:inline-block;font-size:14px;font-weight:600;color:var(--co2)}
+.lead{font-size:17.5px;margin:18px 0 24px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;border:1.5px solid var(--co2);text-decoration:none;font-weight:600;font-size:15px}
+.btn.p{background:var(--co);border-color:var(--co);color:#fff}
+.btn:focus-visible{outline:3px solid var(--cu);outline-offset:2px}
+.fig svg{width:100%;height:auto;display:block}
+.stats{display:flex;flex-wrap:wrap;gap:28px;margin-top:28px}
+.stats div{font-size:14px;color:var(--mute)}
+.stats strong{display:block;font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-size:34px;color:var(--ink);line-height:1.1}
+.src{font-size:13px;color:var(--mute);margin-top:8px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero band"><div class="wrap">
+<div>
+<div class="logos"><img src="img/logo-unilu.png" width="264" height="191" alt="Logo de l'Université de Lubumbashi"><img src="img/logo-polytech.jpg" width="197" height="202" alt="Logo de la Faculté polytechnique de l'Université de Lubumbashi"><span>Université de Lubumbashi<br>Faculté polytechnique</span></div>
+<span class="tag">Dr. Ir. · Docteur en génie mécanique</span>
+<h1>Gauthier Ngandu Kalala</h1>
+<div class="id"><img src="photo.jpg" width="480" height="480" alt="Portrait de Gauthier Ngandu Kalala en toge universitaire"><div>
+<p class="role">Professeur associé et chef du département d'électromécanique, Faculté polytechnique — Université de Lubumbashi (RD Congo)</p></div></div>
+<p class="lead">Je travaille sur le diagnostic vibratoire des machines tournantes : engrenages, roulements et moteurs asynchrones. Mon approche associe modèles dynamiques, jumeaux numériques et apprentissage automatique pour fiabiliser la surveillance des équipements industriels, notamment les broyeurs à boulets de l'industrie minière.</p>
+<div class="btns">
+<a class="btn p" href="https://orcid.org/0000-0002-7712-236X">ORCID 0000-0002-7712-236X</a>
+<a class="btn" href="https://openalex.org/A5089377349">Profil OpenAlex</a>
+<a class="btn" href="#contact">Me contacter</a>
+</div>
+<div class="stats">
+<div><strong>9</strong>publications</div>
+<div><strong>37</strong>citations</div>
+<div><strong>3</strong>indice h</div>
+<div><strong>2022</strong>doctorat, Reims</div>
+</div>
+<p class="src">Citations et indice h : OpenAlex, décembre 2026.</p>
+</div>
+<div class="fig">
+<svg viewBox="0 0 600 460" role="img" aria-label="Deux engrenages en prise avec le signal vibratoire et le spectre mesurés sur le réducteur">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a63ff"/><stop offset="1" stop-color="#0d2fb0"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e88a45"/><stop offset="1" stop-color="#a84d12"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="600" height="460" rx="14" fill="var(--bg)" stroke="var(--line)"/>
+<g id="gears"></g>
+<g font-family="Inter,sans-serif" font-size="13" fill="var(--mute)">
+<text x="40" y="300">Accélération — signal temporel</text>
+<text x="40" y="400">Spectre — raies d'engrènement</text>
+</g>
+<path id="sig" fill="none" stroke="var(--co2)" stroke-width="1.6"/>
+<line x1="40" y1="380" x2="560" y2="380" stroke="var(--line)"/>
+<g id="spec"></g>
+<text x="410" y="56" font-family="Space Grotesk,sans-serif" font-size="14" fill="var(--cu)" font-weight="600">défaut de dent</text>
+<path d="M440 64 L400 112" stroke="var(--cu)" stroke-width="1.5"/>
+</svg>
+</div>
+</div></header>
+
+<style>
+.bio{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.bio p{font-size:17px}
+.tl2{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.tl2 li{position:relative;padding:0 0 18px 22px}
+.tl2 li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--co2)}
+.tl2 li.k::before{background:var(--cu);border-color:var(--cu)}
+.tl2 b{font-family:"Space Grotesk",Inter,system-ui,sans-serif;color:var(--co2);display:block;font-size:15px}
+.tl2 span{font-size:15.5px}
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px;margin-top:40px}
+.pj{display:flex!important;flex-wrap:wrap}.pj li{flex:1 1 300px}
+.duo h3{font-size:20px;margin-bottom:12px}
+.lst{list-style:none;margin:0;padding:0;display:grid;gap:2px;background:var(--line);border:2px solid var(--line)}
+.lst li{background:var(--bg);padding:14px 18px;font-size:15px}
+.lst li b{display:block;font-size:15.5px}
+.lst li i{color:var(--mute)}
+.lst small{display:block;color:var(--mute);font-size:13.5px;margin-top:3px}
+@media(max-width:820px){.bio{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="biographie" class="band"><div class="wrap">
+<div class="bio">
+<div>
+<h2>Biographie</h2>
+<p>Né à Lubumbashi, Gauthier Ngandu Kalala est ingénieur civil électromécanicien de la Faculté polytechnique de l'Université de Lubumbashi (2011), où il a été assistant d'enseignement de 2013 à 2019. Il a ensuite préparé un doctorat en génie mécanique et traitement du signal à l'ITheMM, Université de Reims Champagne-Ardenne, soutenu le 14 décembre 2022, sur le diagnostic vibratoire des engrenages assisté par jumeau numérique.</p>
+<p>Depuis 2022, il est enseignant-chercheur et professeur associé à la Faculté polytechnique de l'UNILU, et depuis avril 2023 chef du département d'électromécanique. Il dirige le laboratoire LGM et l'axe de recherche D2SM « Dynamique des structures et surveillance des machines ». Il est qualifié aux fonctions de maître de conférences en France (CNU 60, 2024-2025) et prépare une habilitation à diriger des recherches sur les jumeaux numériques et l'apprentissage automatique embarqué (IoT, TinyML) pour la surveillance des machines tournantes.</p>
+<p>Ses travaux actuels portent sur la fidélité minimale du jumeau numérique pour le diagnostic embarqué sur microcontrôleur, l'explicabilité des classifications par le jumeau et l'estimation de la durée de vie résiduelle, avec des applications dans l'industrie minière du Katanga.</p>
+</div>
+<div>
+<h3 style="font-size:20px;margin-bottom:16px">Parcours</h3>
+<ol class="tl2">
+<li class="k"><b>Depuis 2023</b><span>Chef du département d'électromécanique, Faculté polytechnique, UNILU</span></li>
+<li class="k"><b>Depuis 2022</b><span>Enseignant-chercheur et professeur associé, UNILU ; enseignant visiteur à l'Université Nouveaux Horizons</span></li>
+<li><b>2024-2025</b><span>Qualification aux fonctions de maître de conférences, CNU 60, France</span></li>
+<li><b>2023</b><span>Chercheur invité, HELHa (CeREF), Mons, Belgique — modélisation et commande d'un robot mobile sur STM32</span></li>
+<li class="k"><b>2022</b><span>Doctorat en génie mécanique, Université de Reims Champagne-Ardenne (ITheMM)</span></li>
+<li><b>2019 – 2022</b><span>Doctorant-chercheur, ITheMM, Reims — jumeau numérique d'engrenages couplé à un modèle par éléments discrets du broyeur</span></li>
+<li><b>2013 – 2019</b><span>Assistant d'enseignement, Faculté polytechnique, UNILU</span></li>
+<li class="k"><b>2011</b><span>Ingénieur civil électromécanicien, automatisation des processus miniers, UNILU</span></li>
+</ol>
+</div>
+</div>
+<div class="duo">
+<div style="grid-column:1/-1"><h3>Projets et responsabilités</h3><ul class="lst pj">
+<li><b>CapMIN · ARES</b>Coordinateur local d'un projet de renforcement des capacités en maintenance industrielle numérique, avec la création d'un master avec les entreprises minières du Katanga<small>Depuis 2026 · HE2B, UNILU, ISTA Kinshasa, UMONS</small></li>
+<li><b>Erasmus+ KA171 · HELHa</b>Coordinateur UNILU de 17 mobilités d'enseignants, d'étudiants et de doctorants entre Lubumbashi et Mons<small>2026 – 2029</small></li>
+<li><b>PAES · AFD – Expertise France</b>Point focal à la Faculté polytechnique : école doctorale, programmes, cotutelles<small>Depuis 2024</small></li>
+<li><b>FSPI · Ambassade de France en RDC</b>Coordinateur scientifique d'un projet d'outils de maintenance SHM/PHM (40 k€)<small>2022 – 2023 · ITheMM-URCA, ISTA Kinshasa, UNILU</small></li>
+</ul></div>
+</div>
+</div></section>
+
+<style>
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:2px;background:var(--line);border:2px solid var(--line)}
+.grid3>div{background:var(--bg);padding:24px}
+.grid3 h3{margin-bottom:8px}
+.grid3 p{margin:0;color:var(--mute);font-size:15.5px}
+.num{font-family:"Space Grotesk",Inter,system-ui,sans-serif;color:var(--cu);font-weight:600;font-size:14px;margin-bottom:10px;display:block}
+.kw{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.kw span{background:var(--zone);border:1px solid var(--line);padding:6px 12px;border-radius:20px;font-size:14px}
+</style>
+<section id="recherche" class="band"><div class="wrap">
+<h2>Recherche : rendre le diagnostic fiable quand les données manquent</h2>
+<p>Les algorithmes d'apprentissage automatique ont besoin de beaucoup de données de défauts, rarement disponibles sur des machines industrielles. Mes travaux construisent des jumeaux numériques physiques pour générer ces données, puis les combinent avec des mesures réelles afin d'entraîner des modèles de diagnostic robustes.</p>
+<div class="grid3" style="margin-top:28px">
+<div><span class="num">Engrenages</span><h3>Dynamique des transmissions</h3><p>Modèles à plusieurs degrés de liberté de réducteurs simple et double étage, prise en compte des efforts impulsifs des broyeurs à boulets, fissures de dent.</p></div>
+<div><span class="num">Roulements</span><h3>Diagnostic par jumeau numérique</h3><p>Bases de données hybrides expérimental + numérique pour la classification des défauts de roulements sous régimes de fonctionnement multiples.</p></div>
+<div><span class="num">Moteurs</span><h3>Machines asynchrones</h3><p>Modèles multiphysiques électrique–mécanique pour détecter les défauts de roulements par analyse du courant statorique.</p></div>
+</div>
+<div class="kw"><span>Analyse vibratoire</span><span>Jumeau numérique</span><span>Apprentissage automatique</span><span>Maintenance prédictive</span><span>Industrie 4.0</span><span>Industrie minière</span><span>Analyse d'enveloppe</span><span>Courant statorique (MCSA)</span></div>
+</div></section>
+
+<style>
+#images{padding-top:0}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px}
+.gal figure{margin:0;display:flex;flex-direction:column;gap:12px}
+.gal .ph{background:#fff;border:2px solid var(--line);border-radius:10px;padding:10px;display:block}
+.gal img{width:100%;height:auto;display:block}
+.gal .ph:focus-visible{outline:3px solid var(--cu);outline-offset:2px}
+.gal figcaption{font-size:15px;color:var(--mute)}
+.gal cite{display:block;font-style:italic;font-size:13.5px;margin-top:4px}
+.gal figcaption b{display:block;color:var(--ink);font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-size:17px;margin-bottom:4px}
+.gal .wide{grid-column:1/-1}
+
+#zoom{border:0;padding:0;background:#fff;max-width:min(96vw,1400px);border-radius:8px}
+#zoom::backdrop{background:rgba(6,10,24,.82)}
+#zoom img{display:block;max-width:100%;max-height:88vh}
+#zoom button{position:absolute;top:8px;right:8px;min-width:44px;min-height:44px;border:0;border-radius:8px;background:var(--co);color:#fff;font:600 20px Inter,system-ui,sans-serif;cursor:pointer}
+</style>
+<section id="images" class="band"><div class="wrap">
+<h2>Les travaux en images</h2>
+<div class="gal">
+<figure class="wide"><a class="ph" href="img/broyeur.jpg" data-z><img src="img/broyeur.jpg" width="1192" height="692" loading="lazy" alt="Schéma de la chaîne d'entraînement d'un broyeur à boulets : moteur, réducteur à engrenages et broyeur soumis aux impacts des boulets"></a>
+<figcaption><b>La chaîne d'entraînement d'un broyeur à boulets</b>Moteur, réducteur et broyeur : les impacts des boulets sur la coque créent des efforts qui remontent jusqu'aux engrenages et brouillent leur signature vibratoire. <cite>Machines, 2022</cite></figcaption></figure>
+<figure><a class="ph" href="img/hybride.jpg" data-z><img src="img/hybride.jpg" width="1297" height="1408" loading="lazy" alt="Cadre conceptuel : jumeau numérique et système physique, recalage du jumeau, puis classification hybride entraînée sur données mesurées et simulées"></a>
+<figcaption><b>Hybrider mesures et jumeau numérique</b>Le jumeau du réducteur est recalé sur les vibrations mesurées au banc ; ses données simulées complètent ensuite les mesures pour entraîner les classifieurs, testés sur des données expérimentales seules. <cite>Journal of Vibration Engineering &amp; Technologies, 2025</cite></figcaption></figure>
+<figure><a class="ph" href="img/precision.jpg" data-z><img src="img/precision.jpg" width="1285" height="721" loading="lazy" alt="Précision des classifieurs KNN et QDA en fonction de la part de données expérimentales dans la base hybride"></a>
+<figcaption><b>20 % de mesures suffisent</b>Précision des classifieurs KNN et QDA selon la part de données expérimentales (VED) : dès 20 % de mesures, complétées par le jumeau, la précision dépasse 90 %. <cite>Journal of Vibration Engineering &amp; Technologies, 2025</cite></figcaption></figure>
+<figure class="wide"><a class="ph" href="img/roul_strat.jpg" data-z><img src="img/roul_strat.jpg" width="1356" height="559" loading="lazy" alt="Deux stratégies d'hybridation pour les roulements : homogène, qui ajoute des données simulées aux mêmes états, et hétérogène, qui complète les états de santé indisponibles"></a>
+<figcaption><b>Deux façons d'hybrider pour les roulements</b>(a) Hybridation homogène : le jumeau ajoute des échantillons aux états déjà mesurés. (b) Hybridation hétérogène : il complète les défauts jamais observés sur la machine, à partir d'un historique incomplet. <cite>Measurement Science and Technology, 2026</cite></figcaption></figure>
+<figure><a class="ph" href="img/roul_cadre.jpg" data-z><img src="img/roul_cadre.jpg" width="1400" height="1062" loading="lazy" alt="Cadre en deux phases : conception du jumeau numérique par recalage, puis diagnostic assisté par le jumeau à partir d'une base hybride"></a>
+<figcaption><b>Du recalage au diagnostic des roulements</b>Phase 1 : le modèle est recalé jusqu'à reproduire les indicateurs mesurés. Phase 2 : le jumeau génère des données qui, mêlées aux mesures, entraînent les algorithmes de diagnostic sous plusieurs régimes de vitesse. <cite>Measurement Science and Technology, 2026</cite></figcaption></figure>
+<figure><a class="ph" href="img/methode.jpg" data-z><img src="img/methode.jpg" width="1400" height="855" loading="lazy" alt="Méthode de diagnostic en trois étapes : validation du modèle dq et extraction d'indicateurs, réduction de la base, classification KNN des défauts"></a>
+<figcaption><b>Un modèle physique pour les défauts rares</b>Le modèle dq du moteur, validé sur banc, génère des signaux pour des défauts rares ou combinés ; quatre indicateurs temporels suffisent ensuite à les classer. <cite>Mechanical Systems and Signal Processing, 2025</cite></figcaption></figure>
+<figure class="wide"><a class="ph" href="img/courant.jpg" data-z><img src="img/courant.jpg" width="1400" height="475" loading="lazy" alt="Courant statorique mesuré et simulé, et leurs spectres, avec un défaut de roulement"></a>
+<figcaption><b>Le roulement vu à travers le courant statorique</b>Courant mesuré et simulé (a) et leurs spectres (b) avec un défaut de bague extérieure : les fréquences caractéristiques du défaut apparaissent autour de la fréquence d'alimentation. <cite>Mechanical Systems and Signal Processing, 2025</cite></figcaption></figure>
+</div>
+<p class="src">Figures extraites des articles publiés. <i>Machines</i> : libre accès, licence CC BY 4.0. <i>J. Vib. Eng. Technol.</i> : © Springer Nature Singapore 2025. <i>Meas. Sci. Technol.</i> : © IOP Publishing 2026. Cliquez sur une figure pour l'agrandir.</p>
+</div></section>
+<dialog id="zoom" aria-label="Figure agrandie"><button id="zclose" aria-label="Fermer">×</button><img id="zimg" alt=""></dialog>
+
+<style>
+#publications{background:var(--zone)}
+.pubs{list-style:none;padding:0;margin:0;display:grid;gap:2px;background:var(--line);border:2px solid var(--line)}
+.pubs li{background:var(--bg);padding:20px 22px;display:grid;grid-template-columns:72px minmax(0,1fr);gap:16px}
+.yr{font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-weight:600;font-size:22px;color:var(--co2)}
+.pubs h3{font-size:17px;margin-bottom:6px}
+.pubs h3 a{color:var(--ink);text-decoration:none}
+.pubs h3 a:hover{color:var(--co2);text-decoration:underline}
+.au{font-size:14.5px;color:var(--mute);margin:0 0 4px}
+.ve{font-size:14.5px;margin:0}
+.ve i{font-style:italic}
+.badge{display:inline-block;font-size:13px;padding:2px 8px;border-radius:4px;background:var(--zone);border:1px solid var(--line);margin-inline-start:6px}
+.badge.c{background:var(--cu);border-color:var(--cu);color:#fff}
+.filt{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.filt button{font:inherit;font-size:15px;min-height:44px;padding:0 16px;border-radius:8px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.filt button[aria-pressed=true]{background:var(--co);border-color:var(--co);color:#fff}
+.filt button:focus-visible{outline:3px solid var(--cu);outline-offset:2px}
+@media(max-width:520px){.pubs li{grid-template-columns:minmax(0,1fr);gap:4px}}
+</style>
+<section id="publications" class="band"><div class="wrap">
+<h2>Publications</h2>
+<div class="filt" role="group" aria-label="Filtrer les publications">
+<button id="f-all" data-f="all" aria-pressed="true">Toutes</button>
+<button id="f-art" data-f="article" aria-pressed="false">Articles de revue</button>
+<button id="f-conf" data-f="conf" aria-pressed="false">Communications</button>
+<button id="f-th" data-f="these" aria-pressed="false">Thèse</button>
+</div>
+<ol class="pubs" id="pubs"></ol>
+<p class="src">Citations OpenAlex, décembre 2026 ; voir le profil pour les valeurs à jour.</p>
+</div></section>
+
+<style>
+.th{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.th blockquote{margin:0;font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-size:clamp(22px,2.6vw,30px);line-height:1.2;font-weight:500}
+.facts{display:grid;gap:2px;background:var(--line);border:2px solid var(--line)}
+.facts div{background:var(--bg);padding:14px 18px;display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:10px;font-size:15.5px}
+.facts span{color:var(--mute)}
+@media(max-width:820px){.th{grid-template-columns:minmax(0,1fr)}}
+.yade{grid-column:1/-1;margin:8px 0 0;display:flex;flex-direction:column;gap:12px}
+.yade .ph{background:#fff;border:2px solid var(--line);border-radius:10px;padding:10px;display:block}
+.yade img{width:100%;height:auto;display:block}
+.yade figcaption{font-size:15px;color:var(--mute);max-width:90ch}
+.yade figcaption b{display:block;color:var(--ink);font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-size:18px;margin-bottom:4px}
+.yade cite{display:block;font-style:italic;font-size:13.5px;margin-top:4px}
+@media(max-width:820px){.yade{grid-column:auto}}
+.dem{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:center;margin-top:8px;padding-top:32px;border-top:2px solid var(--line)}
+.dem canvas{width:100%;aspect-ratio:1;display:block;background:var(--zone);border-radius:12px}
+.dem h3{font-size:22px;margin-bottom:8px}
+.dem p{font-size:15.5px;color:var(--mute)}
+.ctl{display:grid;gap:14px;margin:18px 0}
+.ctl label{display:grid;gap:4px;font-size:15px;font-weight:500}
+.ctl output{font-family:"Space Grotesk",Inter,system-ui,sans-serif;color:var(--cu);font-weight:600}
+.ctl input{width:100%;height:32px;accent-color:var(--co)}
+.dem .btn{font:inherit;font-weight:600;cursor:pointer;background:var(--bg);color:var(--co2)}
+#trace{width:100%;height:70px;display:block}
+.tl{font-size:13px;color:var(--mute);margin:4px 0 0}
+@media(max-width:820px){.dem{grid-column:auto;grid-template-columns:minmax(0,1fr)}}
+
+</style>
+<section id="these" class="band"><div class="wrap th">
+<div>
+<h2>Thèse de doctorat</h2>
+<blockquote>Contribution au diagnostic vibratoire des engrenages assisté par jumeau numérique — application à la surveillance des broyeurs à boulets</blockquote>
+<p>En industrie minière, les réducteurs qui entraînent les broyeurs à boulets subissent des efforts dynamiques sévères qui brouillent le diagnostic. La thèse montre comment un jumeau numérique du réducteur, recalé sur la machine réelle, fournit les données de défauts nécessaires pour entraîner des algorithmes de classification, là où les mesures seules sont insuffisantes.</p>
+<a class="btn" href="https://hal.science/tel-04779878">Lire la thèse sur HAL</a>
+</div>
+<div class="facts">
+<div><span>Soutenance</span>14 décembre 2022</div>
+<div><span>Université</span>Université de Reims Champagne-Ardenne (France)</div>
+<div><span>Laboratoire</span>ITheMM — Institut de Thermique, Mécanique, Matériaux</div>
+<div><span>Direction</span>Pr Xavier Chiementin et Pr Lanto Rasolofondraibe ; encadrante Dr Abir Boujelben</div>
+<div><span>Jury</span>Pr Bovic Kilundu Y'Ebondo (président), Pr Mohamed El Badaoui et Pr Didier Rémond (rapporteurs)</div>
+<div><span>Spécialité</span>Génie mécanique et traitement du signal</div>
+</div>
+<div class="dem">
+<canvas id="mill" width="640" height="640" role="img" aria-label="Simulation par éléments discrets d'un broyeur à boulets en rotation : les boulets sont soulevés par les releveurs puis retombent sur la charge"></canvas>
+<div>
+<h3>Le broyage simulé par éléments discrets</h3>
+<p>Chaque boulet obéit aux lois de Newton ; les contacts boulet–boulet et boulet–coque suivent un modèle ressort–amortisseur avec frottement de Coulomb, comme dans le modèle Yade de la thèse. Les impacts sur la coque, en cuivre, produisent l'effort F<sub>bm</sub>(t) transmis au réducteur.</p>
+<div class="ctl">
+<label for="spd">Vitesse du broyeur : <output id="spdo"></output><input id="spd" type="range" min="20" max="95" step="5" value="65"></label>
+<label for="fil">Taux de remplissage : <output id="filo"></output><input id="fil" type="range" min="10" max="35" step="5" value="25"></label>
+</div>
+<canvas id="trace" width="600" height="70" aria-label="Effort total des boulets sur la coque au cours du temps"></canvas>
+<p class="tl">Effort des boulets sur la coque, F<sub>bm</sub>(t)</p>
+<div class="btns" style="margin-top:14px"><button class="btn" id="play">Pause</button><button class="btn" id="reset">Relancer</button></div>
+<p class="src">Simulation 2D illustrative calculée en direct dans la page : broyeur Ø 0,80 m, boulets Ø 50 mm, frottement 0,3, restitution 0,75, 8 releveurs. Ce n'est pas un résultat de la thèse ; les profils de charge calculés sous Yade sont présentés ci-dessous.</p>
+</div>
+</div>
+<figure class="yade"><a class="ph" href="img/yade.jpg" data-z><img src="img/yade.jpg" width="1400" height="683" loading="lazy" alt="Profils de charge du broyeur simulés par éléments discrets pour quatre diamètres de boulets, accélération simulée et spectrogramme"></a>
+<figcaption><b>Résultats de la thèse : la charge du broyeur simulée sous Yade</b>(a) Trajectoires des boulets dans le broyeur pour quatre diamètres de boulets, avec la hauteur de chute H<sub>f</sub> : 0,6911 m pour des boulets de 60 mm, 0,5966 m pour 120 mm. (b) Accélération simulée sur le réducteur pour des boulets de 120 et 30 mm, et spectrogramme où le bruit de masquage M<sub>n</sub> domine les impulsions P<sub>i</sub>. <cite>Machines, 2022 · licence CC BY 4.0</cite></figcaption></figure>
+</div></section>
+
+<style>
+#enseignement{background:var(--co);color:#fff}
+#enseignement p{color:#dfe6ff}
+.tg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px;margin-top:24px;align-items:start}
+.tc{border:1.5px solid rgba(255,255,255,.35);border-radius:10px;padding:22px}
+.tc h3{margin-bottom:12px}
+.tc ul{list-style:none;margin:0;padding:0}
+.tc li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:10px 0;border-top:1px solid rgba(255,255,255,.2)}
+.tc li span{font-size:15.5px}
+.tc li small{grid-column:1;font-size:13.5px;color:#c7d3ff}
+.tc li b{grid-row:1/3;grid-column:2;align-self:center;font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-size:17px;white-space:nowrap}
+.tnote{font-size:14px;color:#dfe6ff;margin-top:18px;max-width:none}
+#enseignement a{color:#fff}
+.courses{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:24px}
+.courses div{border:1.5px solid rgba(255,255,255,.35);border-radius:10px;padding:22px}
+.courses h3{margin-bottom:6px}
+.courses small{font-size:14px;color:#c7d3ff;display:block}
+</style>
+<section id="enseignement" class="band"><div class="wrap">
+<h2>Enseignement</h2>
+<p>J'enseigne la mécanique, les vibrations et la maintenance aux futurs ingénieurs, de la licence au master, en reliant la théorie aux machines qu'ils rencontreront sur le terrain.</p>
+<div class="tg">
+<div class="tc"><h3>Université de Lubumbashi</h3><ul><li><span>Vibrations et analyse des signaux vibratoires</span><small>M1 ELM</small><b>60 h</b></li><li><span>Dynamique et vibration des systèmes mécaniques</span><small>L3 ELM</small><b>45 h</b></li><li><span>Fiabilité, maintenance et qualité des systèmes industriels</span><small>L3 ELM</small><b>45 h</b></li><li><span>Conception des systèmes mécaniques</span><small>L3 ELM</small><b>45 h</b></li><li><span>Recherche et communication en sciences de l'ingénieur</span><small>L3 ELM</small><b>45 h</b></li><li><span>Conception assistée par ordinateur</span><small>L3 ELM</small><b>30 h</b></li><li><span>Complément de mécanique rationnelle</span><small>L2 ELM</small><b>45 h</b></li><li><span>Logiciels de simulation</span><small>L2 ELM</small><b>30 h</b></li></ul></div>
+<div class="tc"><h3>Université Nouveaux Horizons</h3><ul><li><span>Vibrations et surveillance des structures</span><small>M1 Génie civil</small><b>45 h</b></li><li><span>Recherche et communication en ingénierie</span><small>M1 Génie civil</small><b>30 h</b></li><li><span>Mécanique des fluides et hydraulique appliquée</span><small>L2 ST</small><b>45 h</b></li><li><span>Résistance des matériaux</span><small>L2 STA</small><b>45 h</b></li><li><span>Dessin technique et industriel, prototypage et conception ; électricité</span><small>Prépa à L2</small><b>120 h</b></li></ul></div>
+<div class="tc"><h3>Autres établissements</h3><ul><li><span>Dynamique et vibration des systèmes mécaniques</span><small>L3 / bac+3 · UPL, UNIKOL, ISPT Likasi</small><b>45 à 60 h</b></li><li><span>Fiabilité, maintenance et qualité des systèmes industriels</span><small>bac+4 · ISPT Likasi</small><b>30 h</b></li></ul></div>
+</div>
+<p class="tnote">Volumes annuels, années 2022-2023 à 2025-2026. ELM : électromécanique ; UPL : Université protestante de Lubumbashi ; UNIKOL : Université de Kolwezi ; ISPT : Institut supérieur pédagogique et technique. <a href="#encadrement">Voir aussi l'encadrement doctoral et de master</a>.</p>
+</div></section>
+
+<style>
+#encadrement .wrap>p{margin-top:0}
+.enc{display:flex;flex-wrap:wrap;gap:2px;background:var(--line);border:2px solid var(--line)}
+.enc div{flex:1 1 300px;background:var(--bg);padding:22px;display:flex;flex-direction:column;gap:6px}
+.enc b{font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-size:18px}
+.enc i{font-size:15.5px}
+.enc small{font-size:14px;color:var(--mute)}
+.st{align-self:flex-start;font-size:13px;font-weight:600;padding:3px 10px;border-radius:20px;background:var(--zone);border:1px solid var(--line);color:var(--co2)}
+.st.ok{background:var(--cu);border-color:var(--cu);color:#fff}
+.enc-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:12px;margin:40px 0 16px}
+.enc-h h3{font-size:22px}
+.enc-h span{color:var(--mute);font-size:15px}
+.kpi{display:flex;flex-wrap:wrap;gap:32px;margin:8px 0 28px}
+.kpi div{font-size:14px;color:var(--mute)}
+.kpi strong{display:block;font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-size:36px;color:var(--ink);line-height:1.1}
+</style>
+<section id="encadrement" class="band"><div class="wrap">
+<h2>Encadrement doctoral et de master</h2>
+<p>Les doctorants et étudiants de master que j'encadre ou ai encadrés travaillent sur la surveillance des machines tournantes et des réseaux électriques, le plus souvent en cotutelle entre l'Université de Lubumbashi et l'Université de Reims Champagne-Ardenne, avec des financements Campus France.</p>
+<div class="kpi"><div><strong>5</strong>thèses co-encadrées</div><div><strong>2</strong>thèses soutenues en 2026</div><div><strong>7</strong>mémoires de master</div></div>
+<div class="enc-h"><h3>Thèses de doctorat</h3><span>co-encadrement</span></div>
+<div class="enc">
+<div><span class="st ok">Soutenue le 27 mai 2026</span><b>Stéphanie Moloverya Kavugho</b><i>Surveillance et diagnostic des moteurs asynchrones par analyse des signatures électriques : apport du jumeau numérique</i><small>Cotutelle URCA – UNILU, avec Pr Lanto Rasolofondraibe · Campus France · 2022 – 2026</small></div>
+<div><span class="st ok">Soutenue le 5 novembre 2026</span><b>Ephraïm Moshi Ngele</b><i>Méthodologies d'hybridation de données numériques et expérimentales appliquées à la surveillance des machines tournantes</i><small>URCA – UNILU, avec Pr Xavier Chiementin · Campus France · 2023 – 2026</small></div>
+<div><span class="st">En cours</span><b>Aaron Ntambwe Sapu</b><i>Contribution à l'amélioration de la résilience du réseau électrique face aux menaces extérieures : cas du Grand Katanga</i><small>URCA – UNILU, avec Pr Bruno Robert · Campus France · 2024 – 2027</small></div>
+<div><span class="st">Depuis novembre 2026</span><b>Jérémie Mpoyi Mukendi</b><i>Surveillance guidée par la physique des machines tournantes sous conditions multi-régimes : cas du barrage Inga</i><small>URCA (ITheMM), direction Pr Xavier Chiementin</small></div>
+<div><span class="st">Depuis novembre 2026</span><b>Gerre Mukalay Nguba</b><i>Surveillance de la fatigue de contact de roulement de surface par fusion multisensorielle intelligente : cas des roulements dans les broyeurs de minerais</i><small>Cotutelle URCA (ITheMM) – UNILU, direction Pr Fabrice Bolaers</small></div>
+<div><span class="st">Comité de suivi</span><b>Souleyman Sow</b><i>Simulateur vibratoire de machines tournantes à base d'intelligence artificielle</i><small>URCA · 2023 – 2024</small></div>
+</div>
+<div class="enc-h"><h3>Mémoires de master</h3></div>
+<div class="enc">
+<div><span class="st ok">2024 – 2025</span><b>Gerre Mukalay Nguba</b><i>Surveillance multiphysique par apprentissage automatique des machines tournantes en industrie minière</i><small>Projet FSPI, avec Pr Xavier Chiementin et Pr Bovic Kilundu</small></div>
+<div><span class="st ok">2024 – 2025</span><b>Christian Lefi Nsimba</b><i>Outils de diagnostic des roulements par indicateurs d'état HUMS en milieu industriel sévère</i><small>Projet FSPI, avec Pr Xavier Chiementin et Pr Bovic Kilundu</small></div>
+<div><span class="st ok">2024 – 2025</span><b>Jérémie Mpoyi Mukendi</b><i>Surveillance en ligne par jumeau numérique pour le diagnostic vibratoire des roulements</i><small>Projet FSPI, avec Pr Xavier Chiementin et Pr Bovic Kilundu</small></div>
+<div><span class="st ok">Master</span><b>Ephraïm Moshi Ngele</b><small>Mémoire de master encadré</small></div>
+<div><span class="st ok">Master</span><b>Stéphanie Moloverya Kavugho</b><small>Mémoire de master encadré</small></div>
+<div><span class="st ok">Master</span><b>Christian Bondo Kabulo</b><small>Mémoire de master encadré</small></div>
+<div><span class="st ok">Master</span><b>Loïc Mfwana Mutatshi</b><small>Mémoire de master encadré</small></div>
+</div>
+</div></section>
+
+<style>
+.net{display:flex;flex-wrap:wrap;gap:2px;background:var(--line);border:2px solid var(--line)}
+.net div{background:var(--bg);padding:20px;flex:1 1 230px}
+.net b{display:block;font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-size:17px;margin-bottom:4px}
+.net span{font-size:14.5px;color:var(--mute)}
+</style>
+<section id="reseau" class="band"><div class="wrap">
+<h2>Partenariats scientifiques</h2>
+<div class="net">
+<div><b>Université de Reims Champagne-Ardenne</b><span>ITheMM (Pr Xavier Chiementin, Dr Abir Boujelben) et CReSTIC (Pr Lanto Rasolofondraibe) — France</span></div>
+<div><b>Université Gustave Eiffel</b><span>EMGCU (Pr Franziska Schmidt) — France</span></div>
+<div><b>Université libre de Bruxelles</b><span>Pr Christophe Collette — Belgique</span></div>
+<div><b>HE2B</b><span>Pr Bovic Kilundu — Belgique</span></div>
+<div><b>Université de Mons</b><span>Pr Pierre Dehombreux — Belgique</span></div>
+<div><b>HELHa</b><span>CeREF (Dr Jean-Baptiste Coulaud), Mons — Belgique</span></div>
+<div><b>ISTA Kinshasa</b><span>Partenaire des projets FSPI et CapMIN — RD Congo</span></div>
+</div>
+<p style="margin-top:20px">Co-auteurs principaux : Xavier Chiementin, Lanto Rasolofondraibe, Abir Boujelben, Bovic Kilundu, S. Moloverya Kavugho, Ephraïm Moshi Ngele.</p>
+</div></section>
+
+<style>
+#contact{background:var(--zone)}
+.ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center}
+.mail{font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-size:clamp(18px,2.4vw,26px);font-weight:600;overflow-wrap:anywhere}
+#copied{font-size:14px;color:var(--cu);min-height:1.5em;margin:6px 0 0}
+@media(max-width:820px){.ct{grid-template-columns:minmax(0,1fr)}}
+footer{padding:24px max(5vw,16px);font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+</style>
+<section id="contact" class="band"><div class="wrap ct">
+<div><h2>Contact</h2><p>Pour une collaboration, une expertise en surveillance de machines, un encadrement ou une invitation, écrivez-moi.</p></div>
+<div>
+<p class="mail"><a href="mailto:gauthier.ngandu@polytechunilu.ac.cd">gauthier.ngandu@polytechunilu.ac.cd</a></p>
+<div class="btns"><button class="btn p" id="copy" style="font:inherit;font-weight:600;cursor:pointer">Copier l'adresse</button>
+<a class="btn" href="https://orcid.org/0000-0002-7712-236X">ORCID</a></div>
+<p id="copied" aria-live="polite"></p>
+<p style="margin:0">Faculté polytechnique, Université de Lubumbashi, Lubumbashi, RD Congo</p>
+</div>
+</div></section>
+<footer><div class="wrap"><img src="img/logo-unilu.png" width="264" height="191" alt=""><img src="img/logo-polytech.jpg" width="197" height="202" alt=""><span>© 2026 Gauthier Ngandu Kalala · Faculté polytechnique, Université de Lubumbashi</span></div></footer>
+
+<script>
+{
+const P=[
+{y:2026,t:"Hybrid digital twin-based data enrichment strategy for reliable machine learning-based diagnosis of ball bearings under multi-regime operating conditions",a:"E. Moshi Ngele, G. Ngandu Kalala, A. Boujelben, X. Chiementin, B. Kilundu",v:"Measurement Science and Technology, 37(11), 116107",d:"10.1088/1361-6501/ae526f",k:"article",c:0},
+{y:2026,t:"Towards accurate gear fault diagnosis: hybrid data enrichment by digital twins for machine learning-based monitoring",a:"G. Ngandu Kalala, A. Boujelben, X. Chiementin, L. Rasolofondraibe",v:"Journal of Vibration Engineering & Technologies, 14, 13",d:"10.1007/s42417-025-02252-3",k:"article",c:7},
+{y:2025,t:"Model-based fault diagnosis and monitoring of induction machine bearing fault",a:"S. Moloverya Kavugho, G. Ngandu Kalala, L. Rasolofondraibe, B. Kilundu, X. Chiementin",v:"Mechanical Systems and Signal Processing, 238, 113245",d:"10.1016/j.ymssp.2025.113245",k:"article",c:20},
+{y:2025,t:"Multiphysics model for induction machine bearing fault diagnosis by stator current analysis",a:"S. Moloverya Kavugho, G. Ngandu Kalala, B. Kilundu, L. Rasolofondraibe, X. Chiementin",v:"IEEE SDEMPED 2025",d:"10.1109/sdemped53223.2025.11154262",k:"conf",c:0},
+{y:2025,t:"A contact damping in bearing model for improving robustness of a digital twin-based faults diagnosis",a:"E. Moshi Ngele, G. Ngandu Kalala, X. Chiementin, L. Rasolofondraibe, A. Boujelben, B. Kilundu",v:"SURVISHNO 2025",k:"conf",c:0},
+{y:2022,t:"Modeling impulsive ball mill forces effects on the dynamic behavior of a single-stage gearbox",a:"G. Ngandu Kalala, X. Chiementin, L. Rasolofondraibe, A. Boujelben, B. Kilundu",v:"Machines, 10(4), 226",d:"10.3390/machines10040226",k:"article",c:8},
+{y:2022,t:"Contribution au diagnostic vibratoire des engrenages assisté par jumeau numérique : application à la surveillance des broyeurs à boulets",a:"G. Ngandu Kalala",v:"Thèse de doctorat, Université de Reims Champagne-Ardenne",u:"https://hal.science/tel-04779878",k:"these",c:1},
+{y:2022,t:"Strategy for diagnosing gear defects by digital twin-assisted supervised classification on a ball mill drivetrain",a:"G. Ngandu Kalala, X. Chiementin, L. Rasolofondraibe, A. Boujelben",v:"ISMA 2022, KU Leuven, Belgique",u:"https://openalex.org/W4306834832",k:"conf",c:1},
+{y:2022,t:"Modélisation du comportement vibratoire d'une transmission par engrenages en présence des efforts induits par un broyeur à boulets",a:"G. Ngandu Kalala, X. Chiementin, L. Rasolofondraibe, A. Boujelben",v:"Congrès Français de Mécanique (CFM 2022), Nantes",u:"https://openalex.org/W4301180582",k:"conf",c:0}
+];
+const e=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const L={article:"Revue",conf:"Communication",these:"Thèse"};
+const list=document.getElementById('pubs');
+function render(f){list.innerHTML=P.filter(p=>f==='all'||p.k===f).map(p=>{const u=p.u||(p.d?'https://doi.org/'+p.d:'');return `<li><div class="yr">${p.y}</div><div><h3>${u?`<a href="${e(u)}">${e(p.t)}</a>`:e(p.t)}</h3><p class="au">${e(p.a)}</p><p class="ve"><i>${e(p.v)}</i><span class="badge">${L[p.k]}</span>${p.c?`<span class="badge c">${p.c} citation${p.c>1?'s':''}</span>`:''}</p></div></li>`}).join('')}
+render('all');
+document.querySelectorAll('.filt button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filt button').forEach(x=>x.setAttribute('aria-pressed',x===b));render(b.dataset.f)}));
+document.getElementById('copy').addEventListener('click',async()=>{const o=document.getElementById('copied');try{await navigator.clipboard.writeText('gauthier.ngandu@polytechunilu.ac.cd');o.textContent='Adresse copiée.'}catch(_){o.textContent='Copie impossible ici : sélectionnez l’adresse ci-dessus.'}});
+const z=document.getElementById('zoom'),zi=document.getElementById('zimg');
+document.querySelectorAll('[data-z]').forEach(a=>a.addEventListener('click',ev=>{ev.preventDefault();const im=a.querySelector('img');zi.src=a.getAttribute('href');zi.alt=im.alt;try{z.showModal()}catch(_){z.setAttribute('open','')}}));
+document.getElementById('zclose').addEventListener('click',()=>z.close());
+z.addEventListener('click',ev=>{if(ev.target===z)z.close()});
+/* gears */
+function gear(cx,cy,r,n,fill,id){const pts=[];const ro=r+10,ri=r-6;for(let i=0;i<n;i++){const a=i*2*Math.PI/n,w=Math.PI/n;[[a-w*.5,ri],[a-w*.28,ro],[a+w*.28,ro],[a+w*.5,ri]].forEach(([t,rr])=>pts.push((cx+rr*Math.cos(t)).toFixed(1)+','+(cy+rr*Math.sin(t)).toFixed(1)))}
+return `<ellipse cx="${cx+8}" cy="${cy+r+22}" rx="${r*.9}" ry="8" fill="var(--line)"/><g id="${id}"><polygon points="${pts.join(' ')}" fill="${fill}"/><circle cx="${cx}" cy="${cy}" r="${r*.62}" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="3"/><circle cx="${cx}" cy="${cy}" r="${r*.2}" fill="var(--bg)"/><circle cx="${cx}" cy="${cy}" r="${r*.2}" fill="none" stroke="rgba(0,0,0,.25)" stroke-width="2"/></g>`}
+document.getElementById('gears').innerHTML=gear(200,140,92,24,'url(#g1)','ga')+gear(352,150,58,15,'url(#g2)','gb');
+/* signal */
+let d='';for(let i=0;i<=520;i++){const x=40+i,t=i/520;let y=Math.sin(t*2*Math.PI*24)*7+Math.sin(t*2*Math.PI*48)*3;const ph=(t*6)%1;if(ph<.04)y+=Math.sin(ph*80)*22*(1-ph/.04);d+=(i?'L':'M')+x+' '+(330-y).toFixed(1)}
+document.getElementById('sig').setAttribute('d',d);
+let s='';[[60,.25],[120,.95],[180,.3],[240,.55],[300,.18],[360,.32],[420,.12],[480,.2]].forEach(([x,h],i)=>{s+=`<rect x="${40+x-3}" y="${380-h*60}" width="6" height="${h*60}" fill="${i%2?'var(--co2)':'var(--mute)'}"/>`;[-12,12].forEach(o=>s+=`<rect x="${40+x+o-1.5}" y="${380-h*22}" width="3" height="${h*22}" fill="var(--cu)"/>`)});
+document.getElementById('spec').innerHTML=s;
+}
+</script>
+<script>
+{
+const cv=document.getElementById('mill'),cx=cv.getContext('2d'),tr=document.getElementById('trace'),tx=tr.getContext('2d');
+const spd=document.getElementById('spd'),fil=document.getElementById('fil'),spdo=document.getElementById('spdo'),filo=document.getElementById('filo'),play=document.getElementById('play');
+const R=0.40,rb=0.025,rho=7640,m=rho*Math.PI*rb*rb*0.4/16*16,kn=4e5,mu=0.3,e=0.75,g=9.81,NL=8,rl=0.03;
+const ln=Math.log(e),zeta=-ln/Math.sqrt(Math.PI**2+ln*ln);
+const mb=rho*4/3*Math.PI*rb**3;
+const cbb=2*zeta*Math.sqrt(mb/2*kn),cbw=2*zeta*Math.sqrt(mb*kn);
+const dt=1.2e-4,Nc=42.3/Math.sqrt(2*R);
+let P=[],ang=0,om=0,run=true,hist=new Array(300).fill(0),acc=0,accn=0,flash=[];
+function setup(){
+ const fr=+fil.value/100,area=Math.PI*R*R*fr,n=Math.round(area*0.82/(Math.PI*rb*rb));
+ P=[];let y=-R+rb*1.05,x=-R;let row=0;
+ while(P.length<n){x+=rb*2.05;if(x>R){row++;y+=rb*1.8;x=-R+(row%2)*rb}
+  if(x*x+y*y<(R-rb*1.5)**2)P.push({x,y:y,vx:0,vy:0});if(y>R)break}
+ ang=0;hist.fill(0);label()}
+function label(){spdo.textContent=spd.value+' % de la vitesse critique ('+(Nc*spd.value/100).toFixed(0)+' tr/min)';filo.textContent=fil.value+' %';om=2*Math.PI*Nc*spd.value/100/60}
+function step(){
+ const n=P.length;for(const p of P){p.fx=0;p.fy=-mb*g}
+ let wall=0;
+ for(let i=0;i<n;i++){const a=P[i];
+  for(let j=i+1;j<n;j++){const b=P[j],dx=b.x-a.x,dy=b.y-a.y,d2=dx*dx+dy*dy;if(d2>=4*rb*rb)continue;
+   const d=Math.sqrt(d2)||1e-9,nx=dx/d,ny=dy/d,ov=2*rb-d,rvx=b.vx-a.vx,rvy=b.vy-a.vy,vn=rvx*nx+rvy*ny;
+   let fn=kn*ov-cbb*vn;if(fn<0)fn=0;
+   const tx_=-ny,ty_=nx,vt=rvx*tx_+rvy*ty_,ft=-Math.sign(vt)*Math.min(mu*fn,cbb*Math.abs(vt));
+   const fx=-fn*nx+ft*tx_,fy=-fn*ny+ft*ty_;a.fx+=fx;a.fy+=fy;b.fx-=fx;b.fy-=fy}
+  const r=Math.hypot(a.x,a.y),ov=r+rb-R;
+  if(ov>0){const nx=a.x/r,ny=a.y/r,wvx=-om*a.y,wvy=om*a.x,rvx=a.vx-wvx,rvy=a.vy-wvy,vn=rvx*nx+rvy*ny;
+   let fn=kn*ov+cbw*vn;if(fn<0)fn=0;const tx_=-ny,ty_=nx,vt=rvx*tx_+rvy*ty_,ft=-Math.sign(vt)*Math.min(mu*fn,cbw*Math.abs(vt));
+   a.fx+=-fn*nx+ft*tx_;a.fy+=-fn*ny+ft*ty_;wall+=fn;if(fn>700&&flash.length<40)flash.push({x:a.x,y:a.y,t:1})}
+  for(let k=0;k<NL;k++){const th=ang+k*2*Math.PI/NL,lx=(R-rl*0.6)*Math.cos(th),ly=(R-rl*0.6)*Math.sin(th),dx=a.x-lx,dy=a.y-ly,d=Math.hypot(dx,dy),o=rb+rl-d;
+   if(o>0){const nx=dx/d,ny=dy/d,wvx=-om*ly,wvy=om*lx,vn=(a.vx-wvx)*nx+(a.vy-wvy)*ny;let fn=kn*o-cbw*vn;if(fn<0)fn=0;a.fx+=fn*nx;a.fy+=fn*ny;wall+=fn}}}
+ for(const p of P){p.vx+=p.fx/mb*dt;p.vy+=p.fy/mb*dt;p.x+=p.vx*dt;p.y+=p.vy*dt}
+ ang+=om*dt;acc+=wall;accn++}
+const css=()=>{const c=getComputedStyle(document.body);return{ink:c.color,co:getComputedStyle(document.querySelector('.btn.p')).backgroundColor}};
+function draw(){
+ const W=cv.width,s=W/2/(R*1.08),c=css(),dark=matchMedia('(prefers-color-scheme: dark)').matches&&document.documentElement.dataset.theme!=='light'||document.documentElement.dataset.theme==='dark';
+ cx.clearRect(0,0,W,W);cx.save();cx.translate(W/2,W/2);cx.scale(s,-s);
+ cx.beginPath();cx.arc(0,0,R+0.025,0,7);cx.fillStyle='#c46a2b';cx.fill();
+ cx.beginPath();cx.arc(0,0,R,0,7);cx.fillStyle=dark?'#141b36':'#f4f6ff';cx.fill();
+ for(let k=0;k<NL;k++){const th=ang+k*2*Math.PI/NL;cx.save();cx.rotate(th);cx.fillStyle='#8a4519';cx.fillRect(R-rl*1.6,-rl*0.6,rl*1.7,rl*1.2);cx.restore()}
+ flash=flash.filter(f=>(f.t-=0.06)>0);for(const f of flash){cx.beginPath();cx.arc(f.x,f.y,rb*1.5,0,7);cx.fillStyle='rgba(255,140,40,'+(f.t*0.22)+')';cx.fill()}
+ for(const p of P){const v=Math.hypot(p.vx,p.vy),t=Math.min(1,v/3.5);
+  const gr=cx.createRadialGradient(p.x-rb*0.35,p.y+rb*0.35,rb*0.1,p.x,p.y,rb);
+  const r1=Math.round(96+114*t),g1=Math.round(104-6*t),b1=Math.round(118-78*t);
+  gr.addColorStop(0,'rgb('+Math.min(255,r1+110)+','+Math.min(255,g1+110)+','+Math.min(255,b1+110)+')');gr.addColorStop(1,'rgb('+r1+','+g1+','+b1+')');
+  cx.beginPath();cx.arc(p.x,p.y,rb,0,7);cx.fillStyle=gr;cx.fill()}
+ cx.restore();
+ cx.fillStyle=c.ink;cx.font='600 15px Inter,sans-serif';cx.fillText('Coque et releveurs',14,24);cx.font='13px Inter,sans-serif';cx.fillText('couleur des boulets : vitesse',14,W-14);
+ const TW=tr.width,TH=tr.height,mx=Math.max(1,...hist);tx.clearRect(0,0,TW,TH);tx.beginPath();
+ hist.forEach((v,i)=>{const X=i/(hist.length-1)*TW,Y=TH-3-v/mx*(TH-8);i?tx.lineTo(X,Y):tx.moveTo(X,Y)});tx.strokeStyle='#c46a2b';tx.lineWidth=1.6;tx.stroke()}
+let vis=true;const io=new IntersectionObserver(es=>{vis=es[0].isIntersecting});io.observe(cv);
+function loop(){if(run&&vis){for(let i=0;i<70;i++)step();hist.push(acc/Math.max(1,accn));hist.shift();acc=0;accn=0}draw();requestAnimationFrame(loop)}
+spd.addEventListener('input',label);fil.addEventListener('change',setup);fil.addEventListener('input',()=>{filo.textContent=fil.value+' %'});
+play.addEventListener('click',()=>{run=!run;play.textContent=run?'Pause':'Lecture'});
+document.getElementById('reset').addEventListener('click',setup);
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){run=false;play.textContent='Lecture'}
+setup();for(let i=0;i<4000;i++)step();acc=0;accn=0;loop();
+}
+</script>
+</body>
+</html>
